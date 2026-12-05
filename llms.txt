@@ -1,0 +1,9 @@
+# /Fairy beauty salon Jinnah Garden Islamabad/
+
+Canonical Origin: https://haseeb-demo.github.io/fairy-beauty-salon-jinnah-garden-islamabad
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/fairy-beauty-salon-jinnah-garden-islamabad/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/fairy-beauty-salon-jinnah-garden-islamabad/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/fairy-beauty-salon-jinnah-garden-islamabad/robots.txt): Crawler rules and permissions.
